@@ -1,0 +1,21 @@
+# ── 依赖与构建产物 ──
+node_modules/
+.next/
+dist/
+coverage/
+*.tsbuildinfo
+
+# ── 环境与密钥 ──
+.env
+.env.local
+.env.*.local
+
+# ── 运行时数据（真实业务数据，不入库）──
+seed-data/
+*.log
+
+# ── 内部文档（开发日志/交付说明）──
+project-log.md
+
+# ── macOS ──
+.DS_Store
